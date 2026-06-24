@@ -129,6 +129,7 @@
             <?php if (isAdmin()): ?>
                 <a href="add.php">Add Product</a>
                 <a href="reports.php">Reports</a>
+                <a href="users.php">Users</a>
 
             <?php endif; ?>
         </div>
