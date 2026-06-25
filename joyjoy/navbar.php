@@ -14,11 +14,11 @@
         padding: 0 35px;
         height: 70px;
         background: #ffffff;
-        box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
     }
 
     .nav-left {
-        display: flex; 
+        display: flex;
         align-items: center;
     }
 
@@ -126,8 +126,9 @@
 
         <div class="nav-links">
             <a href="index.php">Products</a>
+            <a href="add.php">Add Product</a>
             <?php if (isAdmin()): ?>
-                <a href="add.php">Add Product</a>
+
                 <a href="reports.php">Reports</a>
                 <a href="users.php">Users</a>
 
@@ -136,12 +137,12 @@
     </div>
 
     <div class="right">
-        <?php 
-            
-            $userRole = strtolower($_SESSION['role'] ?? 'staff'); 
-            $badgeClass = ($userRole === 'admin') ? 'badge-admin' : 'badge-staff';
+        <?php
+
+        $userRole = strtolower($_SESSION['role'] ?? 'staff');
+        $badgeClass = ($userRole === 'admin') ? 'badge-admin' : 'badge-staff';
         ?>
-        
+
         <div class="status-container">
             <span class="status-label">Logged in:</span>
             <span class="user">
